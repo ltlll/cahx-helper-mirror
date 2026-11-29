@@ -1,14 +1,14 @@
 {
  "code": {
-  "version": "20261117-r1",
-  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/code-20261117-r1.zip",
-  "sha256": "eaff13e04d33e06efebae57445efac251d257236661d8347854d008da5adea39",
-  "size": 4649209,
-  "changelog": "修复六道法门新入口流程（点前往直达副本场景，追踪面板点战）；做菜零产出证据诚实计败+材料不足/做菜到头弹窗收工",
+  "version": "2026.11.29-r1",
+  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/code-2026.11.29-r1.zip",
+  "sha256": "36eb6a7460c3e7f6d5341b9f6e6432a8bc7ad6aa43216f459843463642a9d322",
+  "size": 4650789,
+  "changelog": "修复宗门任务假跳过（追踪条目被扫描区裁标题/改名后结构匹配兜底）；新增比武切磋邀请弹窗自动拒绝（队长组队判负连锁根因）；一并带入 liudao 新入口、zhongcai 做菜诚实化等 7 个未发布修复",
   "min_runtime": "",
-  "published_at": "2026-11-17 14:08:46"
+  "published_at": "2026-11-29 12:20:54"
  },
  "full": {
-  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/cahx-helper_2026.11.17.zip"
+  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/cahx-helper_2026.11.29.zip"
  }
 }
