@@ -1,12 +1,12 @@
 {
  "code": {
-  "version": "2026.12.29-r1",
-  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/code-2026.12.29-r1.zip",
-  "sha256": "1cc195ac5123c398d047937d4a266b0895029496169cb5e8d7ba36994897fad6",
-  "size": 4830574,
-  "changelog": "12-29 一条龙修复：沙盘界面退出/活动面板改版导航/购买确认拦截/宴会不适用不计败/吃菜细节",
+  "version": "2026.12.29-r2",
+  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/code-2026.12.29-r2.zip",
+  "sha256": "8e9db0e26e571131dfdac46355acb7eea61f58e551882234b937b4ff0461904a",
+  "size": 4831631,
+  "changelog": "12-29 补修：zudui 判负前自动重试一次（第2次尝试不再空转）+ 组队副本跳过提示明确未执行",
   "min_runtime": "",
-  "published_at": "2026-12-29 16:14:38"
+  "published_at": "2026-12-29 16:42:35"
  },
  "full": {
   "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/cahx-helper_2026.12.29.zip"
