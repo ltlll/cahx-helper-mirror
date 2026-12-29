@@ -1,14 +1,14 @@
 {
  "code": {
-  "version": "2026.12.28-r1",
-  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/code-2026.12.28-r1.zip",
-  "sha256": "187c0ec836d4b0c330cf381605e225f2de6836d0ce656aec57835df3ea73ae34",
-  "size": 4816851,
-  "changelog": "12-28 修复：寻宝罗盘条目扫描区裁剪致失败、做菜到头弹窗/制作台复核/产出证据、宗门完成判定、宝宝烹饪等待、组队视图误判(+宴会篝火入口/其他优化)",
+  "version": "2026.12.29-r1",
+  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/code-2026.12.29-r1.zip",
+  "sha256": "1cc195ac5123c398d047937d4a266b0895029496169cb5e8d7ba36994897fad6",
+  "size": 4830574,
+  "changelog": "12-29 一条龙修复：沙盘界面退出/活动面板改版导航/购买确认拦截/宴会不适用不计败/吃菜细节",
   "min_runtime": "",
-  "published_at": "2026-12-28 20:35:02"
+  "published_at": "2026-12-29 16:14:38"
  },
  "full": {
-  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/cahx-helper_2026.12.28.zip"
+  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/cahx-helper_2026.12.29.zip"
  }
 }
