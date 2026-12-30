@@ -1,14 +1,14 @@
 {
  "code": {
-  "version": "2026.12.29-r2",
-  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/code-2026.12.29-r2.zip",
-  "sha256": "8e9db0e26e571131dfdac46355acb7eea61f58e551882234b937b4ff0461904a",
-  "size": 4831631,
-  "changelog": "12-29 补修：zudui 判负前自动重试一次（第2次尝试不再空转）+ 组队副本跳过提示明确未执行",
+  "version": "2026.12.30-r1",
+  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/code-2026.12.30-r1.zip",
+  "sha256": "eb6776f4c9c464f7fcf9a2819b2086b07b04749417739ed9638b84abb1b03b7d",
+  "size": 4831567,
+  "changelog": "宴会改为19点起从帮会回帮。周一、五、日进泳池找管家，周二、四找宴会大厨办理委托，其他时段跳过。",
   "min_runtime": "",
-  "published_at": "2026-12-29 16:42:35"
+  "published_at": "2026-12-30 19:32:31"
  },
  "full": {
-  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/cahx-helper_2026.12.29.zip"
+  "url": "https://github.com/ltlll/cahx-helper-updates/releases/download/autoupdate/cahx-helper_2026.11.11.zip"
  }
 }
